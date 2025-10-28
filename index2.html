@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+    <!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ahd al halabi — CV</title>
+  <style>
+    /* ====== Classic Dark CV ====== */
+    :root{
+      --bg:#121212;
+      --card:#1c1c1c;
+      --muted:#bdbdbd;
+      --accent:#8a2be2;
+      --white:#fff;
+      --border:#2a2a2a;
+      --paper:#191919;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg) 0%, #0d0d0d 100%);
+      color:var(--muted);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px;
+      line-height:1.45;
+    }
+
+    .wrap{
+      max-width:900px;
+      margin:0 auto;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      border:1px solid var(--border);
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 6px 30px rgba(0,0,0,0.6);
+    }
+
+    header{
+      padding:28px 32px;
+      background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.005));
+      display:flex;
+      align-items:center;
+      gap:20px;
+      border-bottom:1px solid var(--border);
+    }
+
+    .avatar {
+      width:86px;
+      height:86px;
+      border-radius:8px;
+      background:linear-gradient(135deg,var(--accent), #5a1ea6);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--white);
+      font-weight:700;
+      font-size:20px;
+      flex-shrink:0;
+      box-shadow:0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    .head-info h1{
+      margin:0;
+      color:var(--white);
+      font-size:22px;
+      letter-spacing:0.6px;
+    }
+    .head-info .title{
+      color:var(--muted);
+      margin-top:6px;
+      font-size:14px;
+    }
+
+    .content{
+      display:flex;
+      gap:24px;
+      padding:22px 32px;
+    }
+
+    /* left column (main) */
+    .main{
+      flex:2;
+      min-width:0;
+    }
+    .side{
+      flex:1;
+      min-width:220px;
+    }
+
+    section.card{
+      background:var(--paper);
+      border:1px solid var(--border);
+      padding:16px;
+      border-radius:8px;
+      margin-bottom:16px;
+    }
+    h2{
+      margin:0 0 12px 0;
+      color:var(--white);
+      font-size:16px;
+    }
+    p.small{
+      margin:0;color:var(--muted);font-size:14px;
+    }
+
+    /* skills */
+    .skills{ display:flex; flex-wrap:wrap; gap:8px; }
+    .skill{
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.06);
+      color:var(--muted);
+      padding:6px 10px;
+      border-radius:6px;
+      font-size:13px;
+    }
+
+    /* projects table */
+    .projects-list{ display:flex; flex-direction:column; gap:10px; }
+    .proj{
+      border-left:3px solid var(--accent);
+      padding:10px 12px;
+      background:linear-gradient(90deg, rgba(255,255,255,0.01), transparent);
+      border-radius:6px;
+    }
+    .proj a{ color:var(--accent); text-decoration:none; font-weight:600; }
+    .meta{ color:var(--muted); font-size:13px; margin-top:6px; }
+
+    /* contact */
+    .contact-row{ display:flex; gap:8px; align-items:center; margin-bottom:8px; color:var(--muted); }
+    .contact-row strong{ color:var(--white); width:90px; display:inline-block; font-weight:600; }
+
+    /* certificate */
+    .certificate img{
+      max-width:100%;
+      display:block;
+      border:1px solid var(--border);
+      border-radius:6px;
+      margin-top:8px;
+    }
+
+    /* footer */
+    footer{ padding:12px 32px; font-size:13px; color:var(--muted); border-top:1px solid var(--border); text-align:center; }
+
+    /* responsive */
+    @media (max-width:880px){
+      .content{flex-direction:column;padding:18px;}
+      .side{order:2}
+      .main{order:1}
+    }
+
+    /* print friendly */
+    @media print {
+      body{background:white;color:black}
+      .wrap{box-shadow:none;border:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <div class="avatar">AH</div>
+      <div class="head-info">
+        <h1>ahd al halabi</h1>
+        <div class="title">Front-end Developer • UI Developer</div>
+        <div style="margin-top:8px;color:var(--muted);font-size:13px">من فلسطين — مقيم في مصر</div>
+      </div>
+    </header>
+
+    <div class="content">
+      <!-- main -->
+      <div class="main">
+        <section class="card">
+          <h2>نبذة قصيرة</h2>
+          <p class="small">
+            My name is Ahed Al-Halabi. I'm a front-end developer with a passion for UI design. I started with a diploma in cybersecurity in Gaza and studied at UCAS. I work on simple CRUD projects applying concepts and techniques in HTML, CSS, and JavaScrip
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>المشاريع</h2>
+          <div class="projects-list">
+            <div class="proj">
+              <div><a href="https://ahdalhalabi-2004.github.io/Top-Tex2/" target="_blank" rel="noopener">Top-Tex2 — Shop UI (HTML + CSS + Js) .</a></div>
+              <div class="meta">مشروع أول: صفحة واجهة متجر / تصميم واجهة و CSS فقط.</div>
+            </div>
+
+            <div class="proj">
+              <div><span style="color:var(--muted);font-weight:600">CRUD App (محلي)</span></div>
+              <div class="meta">مشروع عملي لتخزين وعرض منتجات باستخدام localStorage و JavaScript — يدعم إضافة/تحديث/حذف.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>التعليم والدورات</h2>
+          <div class="meta">دبلوم أمن سيبراني — غزة (شهادة دبلوم)</div>
+          <div class="meta" style="margin-top:6px">دورات: Front-end (48 ساعة) — شهادة إتمام (مرفقة)</div>
+        </section>
+
+      </div>
+
+      <!-- side -->
+      <aside class="side">
+        <section class="card">
+          <h2>معلومات التواصل</h2>
+          <div class="contact-row"><strong>Email</strong> <span>ahdalhalbi7@gmail.com</span></div>
+          <div class="contact-row"><strong>Phone</strong> <span>01093143764</span></div>
+          <div class="contact-row"><strong>GitHub</strong> <a href="https://ahdalhalabi-2004.github.io/Top-Tex2/" target="_blank" rel="noopener" style="color:var(--accent)">Top-Tex2</a></div>
+          <div class="contact-row"><strong>اللغات</strong> <span>العربية (الأم) — الإنجليزية (مستوى مبتدئ)</span></div>
+        </section>
+
+        <section class="card">
+          <h2>المهارات</h2>
+          <div class="skills" style="margin-top:8px">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">UI Basics</div>
+            <div class="skill">localStorage / CRUD</div>
+          </div>
+        </section>
+
+        <section class="card certificate">
+          <h2>الشهادات</h2>
+          <div class="meta">Front end (48Hour) — شهادة حضور ونجاح</div>
+          <!-- ضع ملف الشهادة في نفس المجلد وغيّر الاسم لو لازم -->
+          <img src="certificate.jpg" alt="Certificate of completion">
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      Created by <strong>ahd al halabi</strong> — Front-end / UI Developer. &nbsp;       
+    </footer>
+
+  </div>
+</body>
+</html>
+
+</body>
+</html>
